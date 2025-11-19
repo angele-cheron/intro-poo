@@ -7,11 +7,17 @@
 namespace App;
 
 // Déclaration de la classe
-class Pen
+class Pen implements IWriterDevice
 {
     // Propriété: variable qui est membre d'une classe
     // C'est une caractéristique de l'objet crée
-    public string $color;
+    protected string $color;
+
+    // Méthode constructeur: appelée lorsqu'on instancie la classe
+    public function __construct( string $css_color = 'black')
+    {
+        $this->color = $css_color;
+    }
 
     // Méthode: fonction qui est membre d'une classe
     // C'est une fonctionnalité de l'objet créer
